@@ -1,0 +1,6 @@
+{
+  "name": "Karsa Studio",
+  "description": "Studio desain web dan produk digital yang berfokus pada kecepatan, kejelasan informasi, dan kemudahan penggunaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
